@@ -1,0 +1,9 @@
+# CN-Pool - from ProxyClean SOCKS5.txt, fetched 2026-12-15 02:28 HKT
+# QX [server_remote] fragment; free public proxies, no-login traffic only
+socks5=144.168.118.5:20144, tag=CN-Pool-01
+socks5=115.190.125.129:7890, tag=CN-Pool-02
+socks5=183.106.215.208:1080, tag=CN-Pool-03
+socks5=113.249.111.67:1080, tag=CN-Pool-04
+socks5=61.142.113.42:6666, tag=CN-Pool-05
+socks5=5.255.109.35:1080, tag=CN-Pool-06
+socks5=69.87.200.101:20141, tag=CN-Pool-07
